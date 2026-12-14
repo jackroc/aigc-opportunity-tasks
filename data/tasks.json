@@ -29,8 +29,8 @@
     },
     "status": "open",
     "published_at": "2023-12-03T09:33:28.000Z",
-    "source_updated_at": "2026-12-13T03:42:45.000Z",
-    "expires_at": "2027-02-11T03:42:45.000Z",
+    "source_updated_at": "2026-12-14T10:29:04.000Z",
+    "expires_at": "2027-02-12T10:29:04.000Z",
     "deadline": null,
     "application_url": "https://github.com/arakoodev/EdgeChains/issues/290",
     "rules_url": "https://github.com/arakoodev/EdgeChains/issues/290",
@@ -49,7 +49,7 @@
       ]
     },
     "competition": {
-      "comment_count": 141,
+      "comment_count": 142,
       "assignee_count": 0,
       "level": "high"
     },
